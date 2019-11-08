@@ -12,7 +12,7 @@
 |`3` |`False` |`terminated` | Evaluates true when Client receives `stop` and begins it's safe-shutdown routine.
 |`4` | `[]` |`loaded_modules` | List of modules passed to `Client.initialize()` to be loaded upon startup. Set in `src/client/init_client.py`|
 |`5`| `False` | `module_loaded` | String containing the name of the currently loaded module.
-|`6`| `[]` | `page_list` | List active pagefile filenames minus the `.bin` extension.
+|`6`| `[]` | `page_list` | List of active pagefile filenames minus the `.bin` extension.
 |`7`| `0` | `this_campaign` | Integer containing this node's contribution to the current network election.
 |`8`| `[]` | `campaign_list` | List containing the contributions of each connected node to the current network election
 |`9`| `[]` | `election_list` | List containing (task, leader) for each elected network representative.
