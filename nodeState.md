@@ -2,7 +2,7 @@
 
 
 ***
-**Client nodeState**
+**Client nodeState:**  `nodeState = [(), [], False, False, [], "", [], 0, [], [], False, False, False]`
 
 | Index           | Initial Value | Standard variable name | Description |
 | -------------   | ------------- | -------------          | ------------|
@@ -15,13 +15,14 @@
 |`6`| `[]` | `page_list` | List of active pagefile filenames minus the `.bin` extension.
 |`7`| `0` | `this_campaign` | Integer containing this node's contribution to the current network election.
 |`8`| `[]` | `campaign_list` | List containing the contributions of each connected node to the current network election
-|`9`| `[]` | `election_list` | List containing (task, leader) for each elected network representative.
+|`9`| `[]` | `election_list` | List containing (task, leader) tuple for each elected network representative.
 |`10`| `False` | `ongoing_election` | Mutex which prevents multiple cluster elections from being initiated by different `vote:` messages before the first election completes.
 |`11`| `False` | `is_cluster_rep` | Evaluates `True` when this node is an elected network representative for any ongoing task.
 |`12`| `False` | `do_mesh_propagation` | Set `True` after ring --> mesh bootstrapping has completed. When `do_mesh_propagation=True`, `Client.repond()` adds message signatures to `nodeState[1]` as messages are received. If `False`, `Client.broadcast()` will add messages to `nodeState[1]` as they are sent, effectively limiting message propagation to one iteration(maximum duplicate message count =`(2*N)-1` times where N = network size)
 
 ***
-**Server nodeState**
+**Server nodeState:**
+`nodeState = [(), [], False, False, False, [], False]`
 
 | Index           | Initial Value | Standard variable name | Description |
 | -------------   | ------------- | -------------          | ------------|
