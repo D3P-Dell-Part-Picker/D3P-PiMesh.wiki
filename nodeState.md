@@ -1,5 +1,7 @@
 `nodeState` is a list initialized at the top of `src/client/client.py` and `src/server/server.py` which stores the node's mutable state. It is read with `self.readnodeState(index)` and written to via `self.writenodeState(nodeState, index, new_value)`
 
+
+***
 **Client nodeState**
 
 | Index           | Initial Value | Standard variable name | Description |
@@ -16,4 +18,17 @@
 |`9`| `[]` | `election_list` | List containing (task, leader) for each elected network representative.
 |`10`| `False` | `ongoing_election` | Mutex which prevents multiple cluster elections from being initiated by different `vote:` messages before the first election completes.
 |`11`| `False` | `is_cluster_rep` | Evaluates `True` when this node is an elected network representative for any ongoing task.
-|`12`| `False` | `do_mesh_propagation` | Set `True` after ring --> mesh bootstrapping has completed. When `do_mesh_propagation=True`, `Client.repond()` adds message signatures to `nodeState[1]` as messages are received. If `False`, `self.broadcast()` will add messages to `nodeState[1]` as they are sent, effectively limiting message propagation to one iteration(maximum duplicate message count =`(2*N)-1` times where N = network size)
+|`12`| `False` | `do_mesh_propagation` | Set `True` after ring --> mesh bootstrapping has completed. When `do_mesh_propagation=True`, `Client.repond()` adds message signatures to `nodeState[1]` as messages are received. If `False`, `Client.broadcast()` will add messages to `nodeState[1]` as they are sent, effectively limiting message propagation to one iteration(maximum duplicate message count =`(2*N)-1` times where N = network size)
+
+***
+**Server nodeState**
+
+| Index           | Initial Value | Standard variable name | Description |
+| -------------   | ------------- | -------------          | ------------|
+| `0`             | `()`          | `net_tuple`            |Tuple containing one (socket, address) tuple per connected node          |
+| `1`             | `[]`          | `message_list`         |List containing signatures (first 16 bytes) of all received messages             |
+|`2` |`False` |`terminated` | Evaluates true when Server receives `stop` and begins it's safe-shutdown routine.
+|`3` |`True`|`net_injection`|When `True,` the server allows network messages to be 'injected' into the network by typing them into the terminal which `src/server/init_server.py` an/or `src/misc/init.py` was run in. `True` by default and when network injection is not explicitly disabled in `src/server/init_server.`|
+|`4`|`False`|`injector_terminated`|Mutex which disables the network injector when a new client connects so the network injector can be re-initialized with an up-to-date network tuple. (`nodeState[0]`)
+|`5` | `[]` |`loaded_modules` | List of modules passed to `Client.initialize()` to be loaded upon startup. Set in `src/client/init_client.py`|
+|`6`| `False` | `do_mesh_propagation` | Set `True` when first `bootstrap:` flag is received. When `do_mesh_propagation=True`, `Server.respond()` adds message signatures to `nodeState[1]` as messages are received. If `False`, `Server.broadcast()` will add messages to `nodeState[1]` as they are sent, effectively limiting message propagation to one iteration(maximum duplicate message count =`(2*N)-1` times where N = network size)
