@@ -1,2 +1,20 @@
-<b>Find a Component</b><br />
-<pre>find:item #</pre>
+# Client Flags
+***
+
+## Find a Component
+
+### Command Syntax
+find:item#
+
+***
+
+
+## Peer Discovery
+
+### Command Syntax
+$discover
+
+***
+## 
+
+
