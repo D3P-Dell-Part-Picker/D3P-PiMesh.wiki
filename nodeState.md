@@ -1,4 +1,4 @@
-`nodeState` is a singleton intialized in the server and the client which essentially contains node's mutable state. It is read with `self.readnodeState(index)` and written to via `self.writenodeState(nodeState, index, new_value)`
+`nodeState` is a singleton intialized in the Server and and Client modules which essentially contains the mutable state of the server or client. It is read with `self.readnodeState(index)` and written to via `self.writenodeState(nodeState, index, new_value)`
 
 
 ***
