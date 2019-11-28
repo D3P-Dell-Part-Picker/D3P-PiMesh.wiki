@@ -4,7 +4,7 @@
 ## Find a Component
 
 ### Command Syntax
-find:item#
+`find:item #`
 
 ***
 
