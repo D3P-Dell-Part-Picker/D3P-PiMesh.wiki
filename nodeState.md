@@ -1,4 +1,4 @@
-`nodeState` is a list initialized at the top of `src/client/client.py` and `src/server/server.py` which stores the node's mutable state. It is read with `self.readnodeState(index)` and written to via `self.writenodeState(nodeState, index, new_value)`
+`nodeState` is a singleton intialized in the server and the client which essentially contains node's mutable state. It is read with `self.readnodeState(index)` and written to via `self.writenodeState(nodeState, index, new_value)`
 
 
 ***
