@@ -3,7 +3,9 @@
 
 ## Find a Component
 
-### Command Syntax
+### Arguments
+`item #`
+### Syntax
 `find:item #`
 
 ***
@@ -11,8 +13,10 @@
 
 ## Peer Discovery
 
-### Command Syntax
-$discover
+### Arguments
+ `(None)`
+### Syntax
+`$discover` (type this into the NetworkInjector)
 
 ***
 ## 
