@@ -3,7 +3,7 @@
 All messages sent to the PiMesh are bytestreams sent via a TCP socket(`AF_INET`, `SOCK_STREAM`), and are colon-separated ASCII-encoded strings formatted like so:
 
 
-    [length of message in bytes, encoded in ASCII]+[message signature]:[flag]:[argument_1]:[argument_2]..... :[argument_n]
+    [ASCII-encoded message length]+[message signature]:[flag]:[argument_1]:[argument_2]..... :[argument_n]
 
 ****Note**: "+" means to literally append the rest of the message to that ASCII-encoded message length, no colon required.** (see below)
 
