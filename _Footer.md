@@ -1,1 +1,2 @@
-[Home](https://github.com/D3P-Dell-Part-Picker/D3P-PiMesh/wiki)
+## [Home](https://github.com/D3P-Dell-Part-Picker/D3P-PiMesh/wiki)
+## [Communicating with the Pi-Mesh](https://github.com/D3P-Dell-Part-Picker/D3P-PiMesh/wiki/Message-Flags-%E2%80%90%E2%80%90%E2%80%90-Communicating-with-the-PiMesh)
