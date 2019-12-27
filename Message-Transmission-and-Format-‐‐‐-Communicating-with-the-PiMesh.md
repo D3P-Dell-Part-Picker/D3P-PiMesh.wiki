@@ -31,7 +31,7 @@ That message tells the receive node to find part number 029-39-293 and light the
 
 ***
 ### <u>Message Flags</u>
-See [The Message Flags Wiki](https://github.com/D3P-Dell-Part-Picker/D3P-PiMesh/wiki/Message-Flags-%E2%80%90%E2%80%90%E2%80%90-Communicating-with-the-PiMesh) for a thourough description of all implemented message flags, what they do, there arguments, etc etc.
+See [The Message Flags Wiki](https://github.com/D3P-Dell-Part-Picker/D3P-PiMesh/wiki/Message-Flags-%E2%80%90%E2%80%90%E2%80%90-Communicating-with-the-PiMesh) for a thorough description of all implemented message flags, what they do, there arguments, etc etc.
 ***
 ### <u>Message Propagation</u>
 All messages recevied by PiMesh nodes are automatically broadcast(unless specifically disallowed) and propagated according to one of two redundant message propagation algorithms, one for ring network and one for mesh networks (The Pimesh will automatically select the correct message propagation algorithm according to the current network architecture).
