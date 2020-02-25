@@ -1,7 +1,7 @@
 # Network Flags
 ***
 
-### <u>find</u>
+# find
 **Description:** Find a part number corresponding to a given "line number" and light the number display on the corresponding Raspberry Pi.
 
 **Syntax:**`find:line_number`
@@ -12,21 +12,21 @@
 
 ***
 
-### <u>echo</u>
+# echo
 **Description:** Instruct all receiving nodes to respond once with the identical message `echo`.
 
 **Syntax:**`echo`
 
 ***
 
-### <u>stop</u>
+# stop
 **Description:** Make all nodes gracefully death themselves.
 
 **Syntax:**`stop`
 
 ***
 
-### <u>config</u>
+# config
 **Description:** Set's various client configuration settings on-the-fly without re initializing.  
 
 **Syntax:** `config:setting:value`  
@@ -41,7 +41,7 @@ Valid `setting`:`value` combinations are:
 
 ***
 
-### <u>ConnectTo</u>
+# ConnectTo
 **Description:** Make receiving nodes connect to some remote address
 
 **Syntax:**`ConnectTo:address`  
@@ -51,7 +51,7 @@ Valid `setting`:`value` combinations are:
 
 ***
 
-### <u>exec</u>
+# exec
 **Description:** Make receiving nodes execute a UNIX command if `command_execution` is set to `True` in `src/client/init_client.py`
 **Syntax:**`exec:command`  
 
@@ -60,7 +60,7 @@ Valid `setting`:`value` combinations are:
 
 ***
 
-### <u>newpage</u>
+# newpage
 **Description:** Instruct all receiving nodes to create the file `src/inter/mem/[page_id].bin` where `[page_id]` is the only argument to `newpage:page_id`
 
 **Syntax:**`newpage:page_id`  
@@ -70,7 +70,7 @@ Valid `setting`:`value` combinations are:
 
 ***
 
-### <u>fetch</u>
+# fetch
 **Description:** Broadcast the contents of [page_id] so other nodes can update their `src/inter/mem/[page_id].bin` file with changes from the rest of the network. Calls `sync:page_id:[pagefile contents]` to push changes to other nodes
 
 **Syntax:**`fetch:page_id`  
@@ -81,7 +81,7 @@ Valid `setting`:`value` combinations are:
 
 ***
 
-### <u>sync</u>
+# sync
 **Description:** Write this node's changes to `src/inter/mem/[page_id]/bin` to other node's to synchronize any completed work.
 
 **Syntax:**`sync:page_id:pagefile_contents`  
@@ -92,7 +92,7 @@ Valid `setting`:`value` combinations are:
 
 ***
 
-### <u>remove</u>
+# remove
 **Description:** Disconnect from a faulty node.
 
 **Syntax:**`remote:node_to_remove`
@@ -102,7 +102,7 @@ Valid `setting`:`value` combinations are:
 
 ***
 
-### <u>vote</u>
+# vote
 **Description:** Start a network election for [reason]
 
 **Syntax:**`vote:reason`
@@ -112,7 +112,7 @@ Valid `setting`:`value` combinations are:
 
 ***
 
-### <u>campaign</u>
+# campaign
 **Description:** Campaign as a potential network representative for [reason]
 
 **Syntax:**`campaign:reason:election_token:our_ip`
@@ -124,7 +124,7 @@ Valid `setting`:`value` combinations are:
 
 ***
 
-### <u>elect</u>
+# elect
 **Description:** Elect the winning node of an election as network representative for [reason]
 **Syntax:**`elect:reason:represenative`
 
@@ -134,7 +134,7 @@ Valid `setting`:`value` combinations are:
 
 ***
 
-### <u>bootstrap</u>
+# bootstrap
 **Description:** Bootstrap the network to some other network architecture.
 **Syntax:**`bootstrap:architecture:architecture_construction_parameter`
 
