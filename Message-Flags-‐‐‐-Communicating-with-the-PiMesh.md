@@ -2,13 +2,13 @@
 ***
 
 ### <u>find</u>
-**Description:** Find a part number and light the number display on the corresponding Raspberry Pi.
+**Description:** Find a part number corresponding to a given "line number" and light the number display on the corresponding Raspberry Pi.
 
-**Syntax:**`find:part_number`
+**Syntax:**`find:line_number`
 
 **Arguments:**  
 
-- `part_number` (example: `093-39-293`)
+- `line_number` (example: `12`)
 
 ***
 
