@@ -5,3 +5,4 @@
 
 ***
 ## [nodeState](https://github.com/D3P-Dell-Part-Picker/D3P-PiMesh/wiki/nodeState)
+## [nodeConfig](https://github.com/D3P-Dell-Part-Picker/D3P-PiMesh/wiki/nodeConfig)
