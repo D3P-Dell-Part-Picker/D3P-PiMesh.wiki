@@ -5,7 +5,7 @@
 
 
 ## Client nodeConfig
-**Client nodeConfig:**  `nodeConfig = [3705, False, "Debug", "Client", None, None, "", 0, "", "", "", socket.socket()]`
+`nodeConfig = [3705, False, "Debug", "Client", None, None, "", 0, "", "", "", socket.socket()]`
 
 | Index           | Initial Value | Standard variable name | Description |
 | -------------   | ------------- | -------------          | ------------|
