@@ -4,8 +4,8 @@
 `nodeConfig` is another singleton-like object which stores the immutable state of the client.
 
 
-## Client nodeState
-**Client nodeState:**  `nodeConfig = [3705, False, "Debug", "Client", None, None, "", 0, "", "", "", socket.socket()]`
+## Client nodeConfig
+**Client nodeConfig:**  `nodeConfig = [3705, False, "Debug", "Client", None, None, "", 0, "", "", "", socket.socket()]`
 
 | Index           | Initial Value | Standard variable name | Description |
 | -------------   | ------------- | -------------          | ------------|
