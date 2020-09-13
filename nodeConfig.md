@@ -1,7 +1,7 @@
 # nodeConfig
 ***
 
-`nodeConfig` is another singleton-like object which stores the immutable state of the client. There is no server nodeConfig.
+`nodeConfig` is another singleton-like object which stores the immutable state of the client. There is no server `nodeConfig`.
 
 
 ## Client nodeConfig
