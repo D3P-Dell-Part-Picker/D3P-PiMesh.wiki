@@ -20,4 +20,4 @@
 |`8`| `""` | `network_architecture` | `"Mesh"` or `"Ring"` or `"Fully Complete"`. Set upon startup.
 |`9`| `""` | `output_node` | Obsolete variable used by obsolete fallback peer discovery algorithm. Don't touch.
 |`10`| `""` | `directory_server` | String containing IP Address/URL to directory server /hosted/ directory.
-|`11`| `socket.socket()` | `localhost` | Socket used by client to connect to localhost server.`.
+|`11`| `socket.socket()` | `localhost` | Socket used by client to connect to localhost server.
