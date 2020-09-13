@@ -10,7 +10,7 @@
 | Index           | Initial Value | Standard variable name | Description |
 | -------------   | ------------- | -------------          | ------------|
 | `0`             | `0`          | `port`            |Port number to listen and connect on          |
-| `1`             | `False`          | `allow_command_execution`         |Allows UNIX commands to be executed by a special "exec:" flag. Don't enable this unless you want your network pwned.             |
+| `1`             | `False`          | `allow_command_execution`         |Allows UNIX commands to be executed by a special "exec:" flag. Don't enable this unless you want your network pwned. Set `command_execution=False` in `client_configuration.json` to disable.             |
 | `2` | `Info` | `log_level`    | Sets log verbosity. `Warning` only shows errors, exceptions and failures. `Info` (recommended) shows limited debugging information as well as errors, warnings, exceptions, and announcements. `Debug` displays all verbose debugging information as well as errors, warning, exceptions, announcements.
 |`3`| `"Client"` | `sub_node` | Tells the primitives module that the calling function is coming from a client. Used to formulate log messages. Don't touch.
 |`4`| `None` | `SALT` | Salt used to create unique message signatures, establish anonymous `ADDR_ID` for file distribution/distributed memory. Initialized as 16 byte hexadecimal integer upon startup.
