@@ -4,11 +4,12 @@
 # find
 **Description:** Find a part number corresponding to a given "line number" and light the number display on the corresponding Raspberry Pi.
 
-**Syntax:**`find:line_number`
+**Syntax:**`find:line_number:token`
 
 **Arguments:**  
 
 - `line_number` (example: `12`)
+- `token` (example: `1234`) This is the number that is displayed on the number display
 
 ***
 
